@@ -1,0 +1,8 @@
+PySide6
+Pillow
+opencv-python
+ImageHash
+numpy
+pyiqa
+torch
+sentence-transformers
